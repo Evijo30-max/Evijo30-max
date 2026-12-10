@@ -22,13 +22,12 @@ jobs:
         env:
           HANDLE: Evijo30-max
           GH_ASCII_URL: https://gh.crafter.run
-          IMAGE_URL: https://raw.githubusercontent.com/Evijo30-max/Evijo30-max/main/avatar.jpg
         run: |
           curl -fsSL --retry 3 --retry-delay 5 \
-            "$GH_ASCII_URL/$HANDLE?theme=dark&image=$IMAGE_URL" \
+            "$GH_ASCII_URL/$HANDLE?theme=dark" \
             -o dark_mode.svg
           curl -fsSL --retry 3 --retry-delay 5 \
-            "$GH_ASCII_URL/$HANDLE?theme=light&image=$IMAGE_URL" \
+            "$GH_ASCII_URL/$HANDLE?theme=light" \
             -o light_mode.svg
 
       - name: Commit only if the card changed

@@ -73,18 +73,18 @@
 
 <div align="center">
   <a href="https://github.com/Evijo30-max/SpamGuard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Evijo30-max&repo=SpamGuard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=C9D1D9" alt="SpamGuard" />
+    <img src="https://gh-card.dev/repos/Evijo30-max/SpamGuard.svg?fullname=" alt="SpamGuard" />
   </a>
   <a href="https://github.com/Evijo30-max/mon-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Evijo30-max&repo=mon-portfolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=C9D1D9" alt="mon-portfolio" />
+    <img src="https://gh-card.dev/repos/Evijo30-max/mon-portfolio.svg?fullname=" alt="mon-portfolio" />
   </a>
 </div>
 <div align="center">
   <a href="https://github.com/Evijo30-max/netcli">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Evijo30-max&repo=netcli&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=C9D1D9" alt="netcli" />
+    <img src="https://gh-card.dev/repos/Evijo30-max/netcli.svg?fullname=" alt="netcli" />
   </a>
   <a href="https://github.com/Evijo30-max/tunnelforge">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Evijo30-max&repo=tunnelforge&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=C9D1D9" alt="tunnelforge" />
+    <img src="https://gh-card.dev/repos/Evijo30-max/tunnelforge.svg?fullname=" alt="tunnelforge" />
   </a>
 </div>
 
@@ -93,14 +93,14 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Evijo30-max&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Evijo30-max&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=Evijo30-max&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Evijo30-max&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Evijo30-max&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Evijo30-max&theme=tokyonight-duo&hide_border=true&background=0D1117" alt="GitHub streak" />
 </div>
 
 <br/>
@@ -114,20 +114,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Evijo30-max&theme=tokyonight" alt="Most commit language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Evijo30-max&theme=tokyonight" alt="Stats card" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Evijo30-max&theme=tokyonight&utcOffset=1" alt="Productive time" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Evijo30-max&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub trophies" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider" />
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Evijo30-max&bg_color=0D1117&color=A78BFA&line=06B6D4&point=FFFFFF&area=true&hide_border=true" alt="Activity graph" width="100%" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider" />
@@ -157,3 +143,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:06B6D4&height=120&section=footer" width="100%" alt="footer" />
 </div>
+
+
+
